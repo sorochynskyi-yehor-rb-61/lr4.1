@@ -1,1 +1,13 @@
+   : 5
 
+---   ---
+  A: 4 3 2 1 0
+  B: 5.00 10.00 15.00 20.00 25.00
+
+---   ---
+   A: 2.00
+̳   A: 0
+   B: 25.00
+
+Process returned 0 (0x0)   execution time : 1.755 s
+Press any key to continue.
