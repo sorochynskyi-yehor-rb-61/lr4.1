@@ -1,10 +1,9 @@
-
 #ifndef FUNCS_H
 #define FUNCS_H
 
 /**
  * @file funcs.h
- * @brief Інтерфейс функцій обробки динамічних масивів (ЛР 4, частина 1).
+ * @brief Р†РЅС‚РµСЂС„РµР№СЃ С„СѓРЅРєС†С–Р№ РѕР±СЂРѕР±РєРё РґРёРЅР°РјС–С‡РЅРёС… РјР°СЃРёРІС–РІ (Р›Р  4, С‡Р°СЃС‚РёРЅР° 1).
  */
 
 void fill_int_array(unsigned int *A, unsigned int Size);
